@@ -1,0 +1,21 @@
+customer_id,name,email,phone,created_at,status
+CUST-0001,John Smith,john@email.com,555-0100,2024-01-15 14:30:22,active
+CUST-0001,John Smith,john@email.com,555-0100,2024-01-15 14:30:22,active
+CUST-0002,Jane Doe,jane@email.com,555-0101,2024-01-15 14:35:10,active
+CUST-0003,Bob Johnson,bob@email.com,555-0102,2024-01-15 14:40:55,active
+CUST-0004,Alice Williams, alice@email.com ,555-0103,2024-01-15 15:22:33,active
+CUST-0004,Alice Williams,alice@email.com,555-0103,2024-01-15 15:22:34,active
+CUST-0005,Charlie Brown,charlie@email.com,555-0104,2024-01-16 09:15:00,active
+CUST-0006,Diana Prince,admin@company.com,555-0105,2024-01-16 10:20:15,active
+CUST-0007,Eve Adams,admin@company.com,555-0106,2024-01-16 11:30:45,active
+CUST-0008,Frank Miller,admin@company.com,555-0107,2024-01-16 12:45:20,active
+CUST-0009,JOHN SMITH,JOHN@EMAIL.COM,555-0100,2024-01-16 14:25:30,inactive
+CUST-0010,Grace Lee,grace@email.com,555-0108,2024-01-17 08:00:00,active
+CUST-0011,Henry Wilson,henry@email.com,555-0109,2024-01-17 09:00:00,active
+CUST-0011,Henry Wilson,henry@email.com,555-0109,2024-01-18 09:00:00,active
+CUST-0011,Henry Wilson,henry@email.com,555-0109,2024-01-19 09:00:00,active
+CUST-0012,Ivy Martinez,ivy@email.com,555-0110,2024-01-17 14:20:10,active
+CUST-0013,Jack Davis,jack@email.com,555-0111,2024-01-17 16:45:25,active
+CUST-0014,Kate Anderson,kate@email.com,555-0112,2024-01-18 10:15:00,active
+CUST-0015,Leo Thompson,leo@email.com,555-0113,2024-01-18 11:30:45,active
+CUST-0016,Mia Garcia,mia@email.com,555-0114,2024-01-18 13:00:20,active
